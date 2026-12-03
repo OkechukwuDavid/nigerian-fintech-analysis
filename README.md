@@ -7,6 +7,7 @@ The analysis will involve data cleaning, querying, exploration and visualization
 
 ## Project Objectives
 - Analyse transaction volumes and values.
+- Analyse revenue patterns and identify the main sources of revenue.
 - Identify transaction trends and patterns.
 - Examine transaction success and failure rates.
 - Investigate customer transaction behaviour.
@@ -20,12 +21,13 @@ The analysis will involve data cleaning, querying, exploration and visualization
 - GitHub – Project documentation and version control.
 
 ## Project Structure
-The project will contain:
-- Dataset
-- Excel analysis
-- SQL queries
-- Tableau dashboards
-- Project documentation
+The repository is organised into the following folders:
+
+- `dataset/` – Raw and cleaned fintech transaction data
+- `excel/` – Data cleaning, pivot tables and charts
+- `sql/` – SQL queries for business analysis
+- `tableau/` – Interactive dashboards and screenshots
+- `documentation/` – Data dictionary, cleaning log and key findings
 
 ## Project Status
 In Progress 🚧
