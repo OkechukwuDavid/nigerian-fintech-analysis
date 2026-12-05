@@ -6,10 +6,10 @@ This folder contains the fictional fintech transaction data used in the Nigerian
 | File | Description |
 |---|---|
 | `fintech_transactions_raw.csv` | Raw transaction data, exactly as generated, before any cleaning |
-| `fintech_transactions_clean.csv` | Cleaned dataset (to be added after the Excel cleaning stage) |
+| `fintech_transactions_clean.csv` | Cleaned dataset (5,000 rows) with duplicates removed, region spelling standardised and missing age groups recovered. See `documentation/cleaning-log.md` |
 
 ## Dataset Summary
-- **Records:** 5,025 rows (one transaction per row)
+- **Records:** 5,000 rows in the cleaned file (5,025 in the raw file, before 25 duplicates were removed)
 - **Period covered:** 1 January 2025 to 31 December 2025
 - **Customers:** 600 fictional customers
 - **Currency:** Nigerian naira (₦)
@@ -32,4 +32,4 @@ This folder contains the fictional fintech transaction data used in the Nigerian
 | device_type | Android, iOS, Feature Phone or POS Machine |
 
 ## Data Quality Note
-The raw file intentionally contains typical data quality issues (such as duplicates, inconsistent spellings and missing values). These are identified and fixed during the cleaning stage, and every fix will be recorded in the `documentation/` folder.
+The raw file intentionally contained typical data quality issues (duplicates, inconsistent spellings and missing values). These were identified and fixed during the cleaning stage, and every fix is recorded in `documentation/cleaning-log.md`.
