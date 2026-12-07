@@ -3,7 +3,7 @@
 ## Project Overview
 This project focuses on analysing financial transactions from a fictional Nigerian fintech company to uncover meaningful business insights and transaction patterns.
 
-The analysis will involve data cleaning, querying, exploration and visualization using Excel, SQL and Tableau.
+The analysis involves data cleaning, querying, exploration and visualization using Excel, SQL and Tableau.
 
 ## Project Objectives
 - Analyse transaction volumes and values.
@@ -30,7 +30,23 @@ The repository is organised into the following folders:
 - `documentation/` – Data dictionary, cleaning log and key findings
 
 ## Project Status
-In Progress 🚧
+| Stage | Status |
+|---|---|
+| Repository setup | Complete |
+| Dataset creation and data dictionary | Complete |
+| Data cleaning in Excel | Complete (see `documentation/cleaning-log.md`) |
+| Excel pivot table analysis | Complete (see `excel/`) |
+| SQL analysis | Not started |
+| Tableau dashboards | Not started |
+| Final findings and recommendations | Not started |
+
+## Key Findings So Far
+These findings come from the Excel analysis. Full details are in the `excel/` folder.
+- The company earned ₦238,971 in fees from 5,000 transactions in 2025.
+- Lagos is the top region by revenue, and December is the busiest month.
+- 10% of transactions failed. USSD has the highest failure rate (15.8%), and Network Timeout is the leading cause of failure.
+- Bill payments earn the most revenue, even though transfers are the most frequent transaction.
+- The top 10 customers (1.7% of customers) bring in about 18% of revenue.
 
 ## Disclaimer
 This project uses fictional data for educational and portfolio purposes. It does not contain actual customer or financial records.
